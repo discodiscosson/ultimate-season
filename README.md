@@ -66,3 +66,6 @@ Register the module in `GAMES` in `js/engine.js`. The order there is the order i
 - The league phase is not in the data yet (only the positions of the 24 teams that reached the knockouts).
 - Shared sign-in and the games menu from the other disco.games games are not wired in yet.
 - Team names like "Malmö FF" and "Dynamo Kyiv" give away the country. Consider short names in hard mode.
+
+## Search visibility (unreleased project)
+Ultimate Season is not a released Disco Games catalogue game. Keep `noindex,follow` in the HTML and `X-Robots-Tag: noindex, follow` on Vercel responses until an explicit launch decision. Do not block crawling in robots.txt: crawlers need to see the noindex directive. Do not add to the main site's catalogue or sitemap. These directives are not access control; the site remains accessible. No application, data or sign-in changes are included.
